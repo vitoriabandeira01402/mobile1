@@ -20,7 +20,7 @@
 mobile1/
 ├── app/                          # Aplicativo Android
 │   ├── build.gradle
-│   ├── google-services.json      # ⚠️ Substituir pelo seu Firebase
+│   ├── google-services.json      
 │   └── src/main/
 │       ├── AndroidManifest.xml
 │       ├── java/com/aluno/iotmobile/
@@ -37,33 +37,6 @@ mobile1/
 ├── settings.gradle
 └── README.md
 ```
-
-## Configuração do Firebase
-
-1. Crie um projeto no [Firebase Console](https://console.firebase.google.com/)
-2. Adicione um app Android com package `com.aluno.iotmobile`
-3. Baixe o `google-services.json` e substitua o arquivo em `app/`
-4. Ative o **Realtime Database** no console Firebase
-5. Configure as regras do banco para permitir leitura/escrita
-
-### Regras do Firebase (para desenvolvimento):
-```json
-{
-  "rules": {
-    ".read": true,
-    ".write": true
-  }
-}
-```
-
-## Dados salvos no Firebase
-
-Cada registro contém:
-- `data_hora`: Data e hora do registro
-- `nome`: Nome do aluno
-- `grau`: Ângulo do servomotor
-- `temperatura`: Temperatura lida
-- `umidade`: Umidade lida
 
 ## Como executar
 
