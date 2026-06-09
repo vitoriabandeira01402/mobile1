@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.IoTMobile" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#1B5E20</item>
+        <item name="colorPrimaryVariant">#4CAF50</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">#E65100</item>
+        <item name="colorSecondaryVariant">#FF6D00</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">#1B5E20</item>
+    </style>
+
+</resources>
